@@ -1,3 +1,3 @@
 # Example Page
-My first GitHub Repo
-Now edited in GitHub
+- My first GitHub Repo
+- Now edited in GitHub
